@@ -1,0 +1,15 @@
+crownoftheabyss/
+├─ build.gradle / gradle.properties / settings.gradle
+└─ src/main/
+   ├─ java/com/crownoftheabyss/
+   │  ├─ CrownOfTheAbyss.java
+   │  ├─ capability/   DivinityCapability, DivinityData, DivinityProvider, Path, Stance
+   │  ├─ network/      ModNetwork, SyncDivinityPacket, CastAuthorityPacket, SetStancePacket
+   │  ├─ authority/    AbstractAuthority, ModAuthorities, ComboRegistry, impl/{Grasp,EventHorizon,ChronoStasis}
+   │  ├─ entity/       ModEntities, SpectralHandEntity, EventHorizonEntity
+   │  ├─ client/       ClientSetup, ModKeys, HudOverlay, SovereignWheelScreen, renderer/*, model/*
+   │  └─ event/        CommonEvents (attach caps, tick, strain)
+   └─ resources/
+      ├─ META-INF/mods.toml, pack.mcmeta
+      ├─ assets/crownoftheabyss/{lang,geo,animations,textures}
+      └─ data/crownoftheabyss/dimension/ (later steps)
